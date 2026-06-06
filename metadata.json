@@ -1,0 +1,6 @@
+{
+  "name": "Omni IA",
+  "description": "Une intelligence artificielle aimable et très intelligente qui répond à toutes les questions, créée par obedalaï sienou.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
